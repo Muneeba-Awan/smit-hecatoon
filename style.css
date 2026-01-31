@@ -1,0 +1,316 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+    overflow-x: hidden !important;
+}
+.container-lg .navbar-brand{
+ background-color: #f3f4f5  !important;
+}
+.btnholder{
+display: flex !important;
+}
+.navbar-brand{
+font-weight: 600 !important;
+display: flex;
+gap: 10px !important;
+}
+
+
+.btn{
+  background: #0066FF  !important;
+  color: white !important;
+  border-radius: 00 !important;
+}
+.btnholder .holder{
+  border: none !important;
+  background-color:#f3f4f5 !important;
+  height: 40px !important;
+width: 80px !important;
+border-radius: 00 !important;
+text-align: center !important;
+} 
+/* hero part */
+.DIV1{ 
+    height: 300PX !important;
+    width: 600PX;
+     /* border: 3px solid red; */
+     position: absolute !important;
+     z-index: 2 !important;
+     margin-top: 200px !important;
+     margin-left: 100px !important;
+     line-height: 20px !important;
+     font-weight: 600 !important;
+}
+.DIV1 h1{
+  font-size: 45px !important;
+  font-weight: 600 !important;
+  line-height: 60px !important;
+}
+.DIV1 mark{
+  background-color: yellow !important;
+}
+.main{
+  height: 100vh !important;
+  width: 100% !important;
+
+}
+.main input{
+border-color: #0066FF !important;
+border-radius: 00 !important;
+width: 200px !important;
+/* border: none; */
+justify-items: center !important;
+
+}
+.list{
+  display: flex !important;
+  margin-top: 15px !important;
+  gap: 20PX !important;
+}
+.insta img{
+    height: 80px !important;
+    width: 80px !important;
+    position: absolute !important;
+    z-index: 3 !important;
+    margin-left: 680px !important;
+    margin-top: 410px !important;
+}
+
+
+.DIV2{
+   height: 700px !important;
+    width: 900PX !important; 
+ 
+    position: absolute !important;
+    z-index: 1 !important;
+    margin-left: 330px !important;
+    background: linear-gradient(180deg, rgba(145, 158, 189, 0.288) 0%, rgba(214, 218, 228, 0.2) 100%);
+}
+.blank .girl{
+
+ height: 70px !important;
+ width: 300px !important;
+ display: flex !important;
+ margin-left: 400px !important;
+ border-radius: 350px !important;
+ margin-top: 20px !important;
+box-shadow: 4px 4px 4px rgb(177, 171, 171) !important;
+}
+.girl img{
+  border-radius: 20px;
+  margin-left: 10px;
+  margin-top: 5px;
+}
+.containerpic{
+    display: flex !important;
+    width: 400px !important;  
+    height: 400px !important; 
+    gap: 5px !important;       
+    border: 1px solid #000 !important;
+    margin-top: 40px !important;
+    margin-left: 400px !important;
+  }
+
+  .left-pic {
+    flex: 2 !important; 
+  }
+
+  .right-pics {
+    flex: 1 !important; 
+    display: flex !important;
+    flex-direction: column !important; 
+    gap: 5px !important;
+  }
+
+  .right-pics img,
+  .left-pic img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important; 
+  }
+  .logos{
+
+    margin-top: 70px !important;
+    margin-left: 50px !important:
+  }
+  /* third */
+  .third{
+  height: 100vh !important;
+  width: 100% !important;
+  margin-top: 100px !important;
+}
+.items{
+display: flex !important;
+  flex-direction: column !important;
+ gap: 30px !important;
+ }
+
+.items h2{
+  font-weight: 900 !important;
+  font-size:40px !important ;
+  width: 300px !important;
+
+}
+.threeh2{
+    font-weight: 700 !important;
+    font-size: 40px !important;
+}
+mark{
+    background-color: yellow !important;
+}
+.para{
+    width: 680px !important
+    margin-left: 350px !important;
+}
+.card{
+    text-align: center !important; 
+     display: flex !important;
+    align-items: center !important;
+    border: 0 !important;
+    box-shadow: 2px 2px 2px 2px rgb(219, 219, 226) !important;
+}
+.card img{
+    width: 50px !important;
+   
+}
+.card1 img{
+    width: 100px !important; !important
+}
+.card-text{
+font-size: 24px !important;
+}
+
+  @media (max-width:576px) {
+    .main{
+        flex-direction: column;
+    }
+    .DIV1{
+        margin-left: 10px;
+    }
+    .DIV1 h1{
+        font-size: 32px;
+        font-weight: 500;
+    }
+    .DIV1 p{
+        font-size: 16px;
+        width: 500px;
+    }
+    .third{
+        margin-top: 300px;
+        flex-direction: column;
+    }
+    .thirdpic img{
+        width: 550px;
+    }
+    .items{
+        justify-content: center;
+        align-items: center;
+    }
+    .three{
+        margin-top: 200px;
+        }
+    .threeh2{
+    font-weight: 700;
+    font-size: 30px;
+    margin-top: 25px;
+}
+.para{
+    margin-left: 50px;
+    font-size: 16px;
+}
+.cards{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+    
+  }
+
+
+
+   .highlight { background-color: #ffff00; padding: 0 5px; font-weight: 800; border-radius: 2px; }
+
+
+        .pill-wrapper { display: flex; justify-content: center; margin-bottom: 30px; }
+        .pill-header {
+            background: white; border-radius: 60px; padding: 10px 25px;
+            display: flex; align-items: center; box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        .profile-ring {
+            width: 50px; height: 50px; border-radius: 50%; padding: 3px;
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+            margin-right: 15px;
+        }
+        .profile-ring img { width: 100%; height: 100%; border-radius: 50%; border: 2px solid #fff; }
+
+    
+        .benefit-box {
+            background: #fff; border: 1px solid #eee; border-radius: 15px;
+            padding: 30px 15px; transition: all 0.3s ease; height: 100%;
+        }
+        .benefit-box:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.05); }
+        .social-icon { width: 50px; height: 50px; margin-bottom: 15px; }
+
+        .feature-card {
+            background: #f8f9fa; border: none; border-radius: 20px;
+            padding: 40px; height: 100%; text-align: left;
+        }
+        .feature-card h3 { font-weight: 800; font-size: 1.5rem; margin-bottom: 15px; }
+        .feature-card p { color: #666; line-height: 1.6; }
+
+        /* 4. Story Gallery (Frame 1610) */
+        .story-thumb {
+            height: 380px; border-radius: 18px; overflow: hidden;
+            position: relative; border: none; cursor: pointer;
+        }
+        .story-thumb img { width: 100%; height: 100%; object-fit: cover; }
+        .story-overlay {
+            position: absolute; bottom: 0; width: 100%; padding: 20px;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            color: white; text-align: left;
+        }
+        .date-label {
+            background: rgba(0,0,0,0.6); font-size: 11px; padding: 3px 10px;
+            border-radius: 5px; display: inline-block; margin-top: 10px;
+        }
+
+        /* Testimonial Section */
+        .testimonial-img { width: 60px; height: 60px; border-radius: 50%; object-fit: cover !important; }
+    
+        .highlight { background: #ffff00; padding: 0 5px; font-weight: bold !important; }
+
+        .pill-header {
+            background: white; border-radius: 50px; padding: 8px 20px !important;
+            display: inline-flex; align-items: center; box-shadow: 0 10px 30px rgba(0,0,0,0.1) !important}
+        .profile-ring {
+            width: 45px; height: 45px; border-radius: 50%; padding: 2px !important;
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888) !important;
+            margin-right: 12px;
+        }
+        .profile-ring img { width: 100%; height: 100%; border-radius: 50%; border: 2px solid #fff !important; }
+
+        .feature-card {
+            background: #f4f6f8; border-radius: 16px; padding: 30px !important;
+            border: none; height: 100%; transition: 0.3s;
+        }
+        .feature-card:hover { background: #ebedf0; }
+
+        .dark-section { background-color: #0f172a; color: white; padding: 80px 0 !important; }
+        .template-card {
+            background: white; color: #111; border-radius: 12px !important;
+            overflow: hidden; border: none; height: 100% !important;
+        }
+        .template-img { height: 180px; background: #e2e8f0; display: flex; align-items: center; justify-content: center !important; }
+
+        .recipe-card {
+            border-radius: 12px; overflow: hidden; position: relative; height: 320px; border: none !important;
+        }
+        .recipe-card img { height: 100%; object-fit: cover !important; }
+        .card-overlay {
+            position: absolute; bottom: 0; width: 100%; padding: 15px !important;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); color: white !important;
+        } !important
